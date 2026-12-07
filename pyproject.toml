@@ -21,7 +21,7 @@ Homepage = "https://github.com/szl-holdings/szl-quant-bench"
 Source = "https://github.com/szl-holdings/szl-quant-bench"
 Issues = "https://github.com/szl-holdings/szl-quant-bench/issues"
 Changelog = "https://github.com/szl-holdings/szl-quant-bench/releases"
-Hugging Face = "https://huggingface.co/SZLHOLDINGS"
+"Hugging Face" = "https://huggingface.co/SZLHOLDINGS"
 
 
 [tool.setuptools.packages.find]
