@@ -27,7 +27,19 @@ fixture is synthetic and labeled as such. Nothing here claims to measure a
 real model unless you pass real logits in. Run states:
 `MEASURED | BLOCKED | INVALID | FAILED`.
 
+## Scope and data boundary
+
+This repository measures logit quantization on supplied logits. The demo fixture is synthetic-only and labeled as synthetic; nothing claims to measure a real model unless real logits are supplied. The implementation is standard-library only, with no downloads or network access.
+
 ## Install and verify
+
+## What this is NOT
+
+- It does not measure weight quantization, GGUF behavior, inference speed, or model quality after a weight conversion.
+- The synthetic fixture curve is not a real-model result, and other model curves will differ.
+- The margin certificate is sufficient, not necessary, and applies only to the supplied and dequantized logits.
+- It does not prove anything about unseen prompts, statistical generalization, GPU kernels, or model safety.
+- Receipt-chain hashes establish byte consistency, not independent origin or signer identity.
 
 ```
 pip install -e . pytest
